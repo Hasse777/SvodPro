@@ -325,4 +325,3 @@ curl http://localhost:6333/collections/sp_chunks
 - Посмотреть логи: `docker compose logs -f`
 
 **Повторный запуск пайплайна:** Просто снова активируйте виртуальное окружение (`source venv/bin/activate`) и запускайте `python run_full_pipeline.py`. Скрипты upsert (обновляют или вставляют) безопасно обновят данные в Supabase и Qdrant для тех же документов.
-```
